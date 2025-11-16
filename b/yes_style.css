@@ -1,0 +1,41 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* evita cortes em mobile */
+    margin: 0;
+    background-color: #f9e3e3;
+    font-family: 'Arial', sans-serif;
+    padding: 20px; /* espaço interno para telas pequenas */
+    box-sizing: border-box;
+}
+
+.container {
+    text-align: center;
+    max-width: 600px; /* limita largura em telas grandes */
+    width: 100%;
+}
+
+.header_text {
+    font-size: 2.5em;
+    color: #d32f2f;
+    margin-bottom: 20px;
+}
+
+/* imagem responsiva */
+.gif_container img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ajustes para celular */
+@media (max-width: 480px) {
+    .header_text {
+        font-size: 1.8em; /* menor em telas pequenas */
+    }
+    .gif_container img {
+        max-width: 300px;
+    }
+}
